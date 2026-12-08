@@ -123,7 +123,7 @@ One host. One bearer. You remint.
 The mint script reads `SCALEKIT_*` from the environment or `~/.hermes/.env`. It also needs `SCALEKIT_MCP_CONFIG_ID`. Put the saved URL in `SCALEKIT_MCP_SERVER_URL`.
 
 ```bash
-uv run --with scalekit-sdk-python scripts/mint-session-token.py
+uv run --with 'scalekit-sdk-python>=2.26.0,<3' scripts/mint-session-token.py
 ```
 
 Do not run `hermes mcp login`. Do not set `auth: oauth`.
